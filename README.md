@@ -1,6 +1,6 @@
 # Willa EEG pilot: open analysis code
 
-Two small pilot analyses for Willa, an open-source, not-for-profit life companion for neurodivergent people. They test whether a simple analysis pipeline (signal complexity and band power) sees known brain-state differences in public EEG recordings, before it is used on anything new.
+Two small pilot analyses for Willa, a not-for-profit life companion for neurodivergent people, being built to be as open source as possible. This pilot code is open source (MIT); the Willa app itself is not yet released. They test whether a simple analysis pipeline (signal complexity and band power) sees known brain-state differences in public EEG recordings, before it is used on anything new.
 
 Both pilots use public data only. No recordings of the author or of any Willa user are in this repository.
 
